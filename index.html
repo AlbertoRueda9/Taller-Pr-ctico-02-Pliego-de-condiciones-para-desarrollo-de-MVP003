@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retor-Gaming Vault</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Retro-Gaming Vault</h1>
+    </header>
+
+    <main>
+        <section id="consulta-1">
+            <h2>Catálogo interactivo de ítems</h2>
+            <p>Catálogo interactivo de ítems de tipo "Hardware" lanzados antes de 1985 (La era dorada).</p>
+            <a href="consulta1.xq">Ejecutar consulta 1</a>
+        </section>
+
+        <section id="consulta-2">
+            <h2>Informe de valor de la colección</h2>
+            <p>Informe de valor de la colección: listado de objetos con estado de conservación 5 (Menta).</p>
+            <a href="consulta2.xq">Ejecutar consulta 2</a>
+        </section>
+
+        <section id="consulta-3">
+            <h2>Certificado de Autenticidad</h2>
+            <p>Buscador por Serial Number que genere una página de "Certificado de Autenticidad" con los datos del ítem.</p>
+
+            <form action="certificado.xq" method="get">
+                <label for="serial">Serial Number:</label>
+                <input type="text" id="serial" name="serial" placeholder="Ej: SN-000085#NI" required>
+                <button type="submit">Buscar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desarrollado por Alberto Rueda Romero <a href="https://github.com/AlbertoRueda9" target="_blank">GitHub</a></p>
+    </footer>
+</body>
+</html>
